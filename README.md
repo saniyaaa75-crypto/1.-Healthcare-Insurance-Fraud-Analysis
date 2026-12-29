@@ -41,3 +41,11 @@ This project focuses on analysing healthcare insurance claims to identify fraudu
 
 ## Project Outcome
 Developed an Excel-based healthcare insurance fraud analysis dashboard to support claim monitoring, identify fraud patterns and improve data-driven decision-making.
+
+## Dashboard Preview
+
+### Dashboard 1 – Fraud Analysis
+![Dashboard 1](Healthcare-Fraud-Dashboard-1.png)
+
+### Dashboard 2 – Detailed Fraud Analysis
+![Dashboard 2](Healthcare-Fraud-Dashboard-2.png)
